@@ -14,7 +14,7 @@ Here's a non exhaustive list of my open source contributions, often shadowed by 
 
 In my spare time I'm building [Authdog](https://www.authdog.com), an Agentic First Identity platform.
 
-<p align="center">
+<p align="left">
   <a href="https://github.com/authdog"><img width="360" alt="Authdog" src="assets/authdog-logo-dark.svg" /></a>
 </p>
 
