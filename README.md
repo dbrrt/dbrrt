@@ -15,8 +15,7 @@ Here's a non exhaustive list of my open source contributions, often shadowed by 
 I'm building [Authdog](https://github.com/authdog), an Agentic Identity platform.
 
 <p align="center">
-  <a href="https://github.com/authdog"><img width="360" alt="Authdog" src="assets/authdog-logo-light.svg#gh-light-mode-only" /></a>
-  <a href="https://github.com/authdog"><img width="360" alt="Authdog" src="assets/authdog-logo-dark.svg#gh-dark-mode-only" /></a>
+  <a href="https://github.com/authdog"><img width="360" alt="Authdog" src="assets/authdog-logo-dark.svg" /></a>
 </p>
 
 [Authdog](https://www.authdog.com) issues identities to people, workloads, and agents, decides what those identities can do, and investigates abuse on that stream. Agents get their own scoped credentials. People still get passwordless, passkeys, SSO, and SCIM.
