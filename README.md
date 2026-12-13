@@ -1,6 +1,6 @@
 Hi there,
 
-I'm David, a Platform, DevOps, Web and Security enthusiast.
+I'm David, an Artifical Intelligence, Data, Platform, MLOps, DevOps, Web and Security enthusiast.
 
 Here's a non exhaustive list of my open source contributions, often shadowed by AI:
 
