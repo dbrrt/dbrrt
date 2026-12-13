@@ -12,7 +12,7 @@ Here's a non exhaustive list of my open source contributions, often shadowed by 
 | ![Zig](https://img.shields.io/badge/Zig-f7a41d?logo=zig&logoColor=white) | [zorm](https://github.com/dbrrt/zorm) | Centralized, type-safe schema. Run any DB dialect. |
 | ![Zig](https://img.shields.io/badge/Zig-f7a41d?logo=zig&logoColor=white) | [graphql-zig-server](https://github.com/dbrrt/graphql-zig-server) | A GraphQL server on bolt. |
 
-In my spare time I'm building [Authdog](https://www.authdog.com), an Agentic First Identity platform.
+In my spare time I'm building [Authdog](https://www.authdog.com), an Identity platform for Humans and Agents.
 
 <p align="left">
   <a href="https://github.com/authdog"><img width="360" alt="Authdog" src="assets/authdog-logo-dark.svg" /></a>
