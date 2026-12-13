@@ -24,4 +24,13 @@ In my spare time I'm building [Authdog](https://www.authdog.com), an Identity pl
 - [Access Control](https://www.authdog.com/product/access-control). One authorization model per environment: RBAC, ABAC, or fine-grained authorization.
 - [Observability](https://www.authdog.com/product/siem). Lidar, the identity SIEM: search events, correlate detections, and triage Signals.
 
-The [authdog](https://github.com/authdog) organization also publishes the [SDK](https://github.com/authdog/sdk), [web SDK](https://github.com/authdog/web-sdk), [CLI](https://github.com/authdog/cli), and [Keylab](https://github.com/authdog/keylab).
+| Project | About |
+| --- | --- |
+| [web-sdk](https://github.com/authdog/web-sdk) | Framework SDKs for web, mobile, and backends. |
+| [sdk](https://github.com/authdog/sdk) | Language SDKs for Authdog APIs. |
+| [mobile-sdk](https://github.com/authdog/mobile-sdk) | Expo, iOS, and Android clients. |
+| [cli](https://github.com/authdog/cli) | Official CLI for management and identity services. |
+| [keylab](https://github.com/authdog/keylab) | JWT create/verify without rolling your own crypto. |
+| [agent-skills](https://github.com/authdog/agent-skills) | Skills for agentic onboarding onto Authdog. |
+| [samples](https://github.com/authdog/samples) | Quick starters on mainstream stacks. |
+| [unified-samples](https://github.com/authdog/unified-samples) | Web, iOS, and CLI on one environment. |
