@@ -1,6 +1,6 @@
-I'm David. Platforms, DevOps, the web, and security.
+I'm David. I work on platforms, DevOps, the web, and security.
 
-Open source. Often shadowed by AI:
+Open source I write, often shadowed by AI:
 
 | Language | Project | Site | About |
 | --- | --- | --- | --- |
@@ -8,7 +8,7 @@ Open source. Often shadowed by AI:
 | ![Zig](https://img.shields.io/badge/Zig-f7a41d?logo=zig&logoColor=white) | [zose](https://github.com/dbrrt/zose) | | JOSE for Zig: JWT, JWS, JWE, and JWK. |
 | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) | [nosecrypto](https://github.com/dbrrt/nosecrypto) | https://dbrrt.github.io/nosecrypto/ | JOSE for Node.js, Bun, browsers, and Cloudflare Workers. |
 | ![Zig](https://img.shields.io/badge/Zig-f7a41d?logo=zig&logoColor=white) | [zorm](https://github.com/dbrrt/zorm) | https://dbrrt.github.io/zorm/ | Centralized, type-safe schema. Run any DB dialect. |
-| ![Zig](https://img.shields.io/badge/Zig-f7a41d?logo=zig&logoColor=white) | [graphql-zig-server](https://github.com/dbrrt/graphql-zig-server) | | A GraphQL server on bolt. |
+| ![Zig](https://img.shields.io/badge/Zig-f7a41d?logo=zig&logoColor=white) | [graphql-zig-server](https://github.com/dbrrt/graphql-zig-server) | https://dbrrt.github.io/graphql-zig-server/ | A GraphQL server on bolt. |
 
 In my spare time I'm building [Authdog](https://www.authdog.com), an Identity platform for Humans and Agents.
 
