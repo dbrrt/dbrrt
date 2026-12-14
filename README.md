@@ -10,6 +10,7 @@ Open source I write, often shadowed by AI:
 | ![Zig](https://img.shields.io/badge/Zig-f7a41d?logo=zig&logoColor=white) | [zorm](https://github.com/dbrrt/zorm) | https://dbrrt.github.io/zorm/ | Centralized, type-safe schema. Run any DB dialect. |
 | ![Zig](https://img.shields.io/badge/Zig-f7a41d?logo=zig&logoColor=white) | [graphql-zig-server](https://github.com/dbrrt/graphql-zig-server) | https://dbrrt.github.io/graphql-zig-server/ | A GraphQL server on bolt. |
 | ![Zig](https://img.shields.io/badge/Zig-f7a41d?logo=zig&logoColor=white) | [zurl](https://github.com/dbrrt/zurl) | https://dbrrt.github.io/zurl/ | Fastest library for transferring data with URLs. |
+| ![Zig](https://img.shields.io/badge/Zig-f7a41d?logo=zig&logoColor=white) | [zpod](https://github.com/dbrrt/zpod) | https://dbrrt.github.io/zpod/ | A RISC-V machine that runs one command from a snapshot. |
 
 Platforms I build and maintain:
 
