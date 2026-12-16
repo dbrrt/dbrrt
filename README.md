@@ -1,6 +1,6 @@
 I'm David. I work on platforms, DevOps, the web, and security.
 
-Open source I write, often shadowed by AI:
+Open source I write, often shadowed by AI. The pages are at [dbrrt.github.io](https://dbrrt.github.io/).
 
 | Language | Project | Site | About |
 | --- | --- | --- | --- |
