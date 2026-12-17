@@ -82,7 +82,7 @@ The hosted sign-in page, with the logo, copy, and colors.
 
 </details>
 
-Open source I write, often shadowed by AI. The pages are at [dbrrt.github.io](https://dbrrt.github.io/).
+Open source I write, often shadowed by AI.
 
 - [bolt](https://github.com/dbrrt/bolt) — HTTP/1.1, HTTP/2, HTTP/3, and gRPC from one handler, in Zig. [Docs](https://dbrrt.github.io/bolt/)
 - [zose](https://github.com/dbrrt/zose) — JOSE for Zig: JWT, JWS, JWE, and JWK.
