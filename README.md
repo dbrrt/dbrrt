@@ -11,14 +11,6 @@ Authdog issues identities to people, workloads, and agents, decides what those i
 - [Access Control](https://www.authdog.com/product/access-control) — one model per environment: RBAC, ABAC, or [Fine Grained Authorization](https://www.authdog.com/product/fga). The check from the app stays the same.
 - [Observability](https://www.authdog.com/product/cyber-threats) — Lidar searches events, correlates detections, and triages Signals.
 
-</details>
-
-<p align="center">
-  <a href="https://www.authdog.com">Website</a> ·
-  <a href="https://console.authdog.com">Console</a> ·
-  <a href="https://www.authdog.com/docs">Docs</a>
-</p>
-
 <table>
 <tr>
 <td width="50%" align="center" valign="top">
@@ -81,6 +73,14 @@ The hosted sign-in page, with the logo, copy, and colors.
 </td>
 </tr>
 </table>
+
+</details>
+
+<p align="center">
+  <a href="https://www.authdog.com">Website</a> ·
+  <a href="https://console.authdog.com">Console</a> ·
+  <a href="https://www.authdog.com/docs">Docs</a>
+</p>
 
 Open source I write, often shadowed by AI. The pages are at [dbrrt.github.io](https://dbrrt.github.io/).
 
