@@ -1,6 +1,6 @@
 I'm David. I work on platforms, DevOps, the web, and security.
 
-I build [Authdog](https://www.authdog.com), an identity platform for Humans and Agents.
+I build [Authdog](https://github.com/authdog), an Identity and Observability platform for Agents and Humans.
 
 <p align="center">
   <a href="https://www.authdog.com">Website</a> ·
@@ -31,13 +31,13 @@ People in the environment, with status and the provider they used to sign in.
 </tr>
 <tr>
 <td width="50%" align="center" valign="top">
-<a href="https://www.authdog.com/product/ai">
-<img src="assets/console/agents.png" alt="Authdog console agents start: register an API agent, create a sign-in agent, or publish auth.md" width="400" height="250">
+<a href="https://www.authdog.com/docs/console/audit">
+<img src="assets/console/audit.png" alt="Authdog console audit overview with hundreds of events over the last day and an activity timeline" width="400" height="250">
 <br>
-<b>Agents</b>
+<b>Audit</b>
 </a>
 <br>
-Start with an API agent, a sign-in agent, or auth.md.
+Events, actors, and signals for the environment.
 </td>
 <td width="50%" align="center" valign="top">
 <a href="https://www.authdog.com/product/authentication">
@@ -51,22 +51,22 @@ Single sign-on, email and password, passkeys, magic auth, and SMS, turned on per
 </tr>
 <tr>
 <td width="50%" align="center" valign="top">
-<a href="https://www.authdog.com/product/access-control">
-<img src="assets/console/authorization.png" alt="Authdog console authorization model picker with RBAC active, and ABAC and fine-grained authorization available" width="400" height="250">
+<a href="https://www.authdog.com/product/fga">
+<img src="assets/console/fga.png" alt="Authdog console FGA model explorer for the Console project: a saved model of users, teams, organizations, and repos, and the graph of those types and relations" width="400" height="250">
 <br>
-<b>Authorization</b>
+<b>FGA</b>
 </a>
 <br>
-Each environment uses one model: RBAC, ABAC, or fine-grained authorization.
+A configured store: the model, and the graph of types and relations.
 </td>
 <td width="50%" align="center" valign="top">
-<a href="https://www.authdog.com/docs/console/audit">
-<img src="assets/console/audit.png" alt="Authdog console audit overview with hundreds of events over the last day and an activity timeline" width="400" height="250">
+<a href="https://www.authdog.com/docs/console/branding">
+<img src="assets/console/branding.png" alt="Authdog console branding hosted pages preview: a sign-in card with the logo, Google and Passkey, and email" width="400" height="250">
 <br>
-<b>Audit</b>
+<b>Branding</b>
 </a>
 <br>
-Events, actors, and signals for the environment.
+The hosted sign-in page, with the logo, copy, and colors.
 </td>
 </tr>
 </table>
