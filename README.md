@@ -2,6 +2,17 @@ I'm David. I work on platforms, DevOps, the web, and security.
 
 I build [Authdog](https://github.com/authdog), an Identity and Observability platform for Agents and Humans.
 
+<details>
+<summary>Read more</summary>
+
+Authdog issues identities to people, workloads, and agents, decides what those identities can do, and investigates abuse on that stream. Agents get scoped credentials. People get passwordless, passkeys, SSO, and SCIM.
+
+- [Agentic Identity](https://www.authdog.com/product/ai) — scoped credentials for workloads and agents, OAuth in front of MCP tools, and every call attributable to a named agent.
+- [Access Control](https://www.authdog.com/product/access-control) — one model per environment: RBAC, ABAC, or [Fine Grained Authorization](https://www.authdog.com/product/fga). The check from the app stays the same.
+- [Observability](https://www.authdog.com/product/cyber-threats) — Lidar searches events, correlates detections, and triages Signals.
+
+</details>
+
 <p align="center">
   <a href="https://www.authdog.com">Website</a> ·
   <a href="https://console.authdog.com">Console</a> ·
@@ -52,9 +63,9 @@ Single sign-on, email and password, passkeys, magic auth, and SMS, turned on per
 <tr>
 <td width="50%" align="center" valign="top">
 <a href="https://www.authdog.com/product/fga">
-<img src="assets/console/fga.png" alt="Authdog console FGA model explorer for the Console project: a saved model of users, teams, organizations, and repos, and the graph of those types and relations" width="400" height="250">
+<img src="assets/console/fga.png" alt="Authdog console Fine Grained Authorization model explorer for the Console project: a saved model of users, teams, organizations, and repos, and the graph of those types and relations" width="400" height="250">
 <br>
-<b>FGA</b>
+<b>Fine Grained Authorization</b>
 </a>
 <br>
 A configured store: the model, and the graph of types and relations.
