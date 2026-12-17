@@ -82,12 +82,10 @@ The hosted sign-in page, with the logo, copy, and colors.
 
 </details>
 
-Open source I write, often shadowed by AI.
+Open Source libraries
 
-- [bolt](https://github.com/dbrrt/bolt) — HTTP/1.1, HTTP/2, HTTP/3, and gRPC from one handler, in Zig. [Docs](https://dbrrt.github.io/bolt/)
-- [zose](https://github.com/dbrrt/zose) — JOSE for Zig: JWT, JWS, JWE, and JWK.
-- [nosecrypto](https://github.com/dbrrt/nosecrypto) — JOSE for Node.js, Bun, browsers, and Cloudflare Workers. [Docs](https://dbrrt.github.io/nosecrypto/)
-- [zorm](https://github.com/dbrrt/zorm) — Centralized, type-safe schema. Run any DB dialect. [Docs](https://dbrrt.github.io/zorm/)
-- [graphql-zig-server](https://github.com/dbrrt/graphql-zig-server) — A GraphQL server on bolt. [Docs](https://dbrrt.github.io/graphql-zig-server/)
-- [zurl](https://github.com/dbrrt/zurl) — Fastest library for transferring data with URLs. [Docs](https://dbrrt.github.io/zurl/)
-- [zpod](https://github.com/dbrrt/zpod) — A RISC-V machine that runs one command from a snapshot. [Docs](https://dbrrt.github.io/zpod/)
+| Name | Technology | Description | URI |
+| --- | --- | --- | --- |
+| [bolt](https://github.com/dbrrt/bolt) | Zig | HTTP/1.1, HTTP/2, HTTP/3, and gRPC from one handler. | https://dbrrt.github.io/bolt/ |
+| [zorm](https://github.com/dbrrt/zorm) | Zig | Centralized, type-safe schema. Run any DB dialect. | https://dbrrt.github.io/zorm/ |
+| [graphql-zig-server](https://github.com/dbrrt/graphql-zig-server) | Zig | A GraphQL server on bolt. | https://dbrrt.github.io/graphql-zig-server/ |
