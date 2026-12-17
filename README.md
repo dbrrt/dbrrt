@@ -1,19 +1,67 @@
 I'm David. I work on platforms, DevOps, the web, and security.
 
+I build [Authdog](https://www.authdog.com), an identity platform for Humans and Agents.
+
+<p align="center">
+  <a href="https://www.authdog.com">Website</a> ·
+  <a href="https://console.authdog.com">Console</a> ·
+  <a href="https://www.authdog.com/docs">Docs</a>
+</p>
+
+**Dashboard.** Sign-ins on a map, with providers, readiness, and uptime for the environment.
+
+<p align="center">
+  <a href="https://www.authdog.com/product/console">
+    <img src="assets/console/dashboard.png" alt="Authdog console dashboard for the Demo environment: a sign-in map, login counts, an event log, providers, and uptime" width="880">
+  </a>
+</p>
+
+**Users.** People in the environment, with status and the provider they used to sign in.
+
+<p align="center">
+  <a href="https://www.authdog.com/product/user-management">
+    <img src="assets/console/users.png" alt="Authdog console users list with active and inactive accounts and GitHub, Google, LinkedIn, Local, and Microsoft providers" width="880">
+  </a>
+</p>
+
+**Agents.** Start with an API agent, a sign-in agent, or auth.md.
+
+<p align="center">
+  <a href="https://www.authdog.com/product/ai">
+    <img src="assets/console/agents.png" alt="Authdog console agents start: register an API agent, create a sign-in agent, or publish auth.md" width="880">
+  </a>
+</p>
+
+**Authentication.** Single sign-on, email and password, passkeys, magic auth, and SMS, turned on per environment.
+
+<p align="center">
+  <a href="https://www.authdog.com/product/authentication">
+    <img src="assets/console/authentication.png" alt="Authdog console authentication methods: single sign-on, email and password, passkeys, magic auth, and SMS" width="880">
+  </a>
+</p>
+
+**Authorization.** Each environment uses one model: RBAC, ABAC, or fine-grained authorization.
+
+<p align="center">
+  <a href="https://www.authdog.com/product/access-control">
+    <img src="assets/console/authorization.png" alt="Authdog console authorization model picker with RBAC active, and ABAC and fine-grained authorization available" width="880">
+  </a>
+</p>
+
+**Audit.** Events, actors, and signals for the environment.
+
+<p align="center">
+  <a href="https://www.authdog.com/docs/console/audit">
+    <img src="assets/console/audit.png" alt="Authdog console audit overview with hundreds of events over the last day and an activity timeline" width="880">
+  </a>
+</p>
+
 Open source I write, often shadowed by AI. The pages are at [dbrrt.github.io](https://dbrrt.github.io/).
 
-| Language | Project | Site | About |
-| --- | --- | --- | --- |
-| ![Zig](https://img.shields.io/badge/Zig-f7a41d?logo=zig&logoColor=white) | [bolt](https://github.com/dbrrt/bolt) | https://dbrrt.github.io/bolt/ | HTTP/1.1, HTTP/2, HTTP/3, and gRPC from one handler, in Zig. |
-| ![Zig](https://img.shields.io/badge/Zig-f7a41d?logo=zig&logoColor=white) | [zose](https://github.com/dbrrt/zose) | | JOSE for Zig: JWT, JWS, JWE, and JWK. |
-| ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) | [nosecrypto](https://github.com/dbrrt/nosecrypto) | https://dbrrt.github.io/nosecrypto/ | JOSE for Node.js, Bun, browsers, and Cloudflare Workers. |
-| ![Zig](https://img.shields.io/badge/Zig-f7a41d?logo=zig&logoColor=white) | [zorm](https://github.com/dbrrt/zorm) | https://dbrrt.github.io/zorm/ | Centralized, type-safe schema. Run any DB dialect. |
-| ![Zig](https://img.shields.io/badge/Zig-f7a41d?logo=zig&logoColor=white) | [graphql-zig-server](https://github.com/dbrrt/graphql-zig-server) | https://dbrrt.github.io/graphql-zig-server/ | A GraphQL server on bolt. |
-| ![Zig](https://img.shields.io/badge/Zig-f7a41d?logo=zig&logoColor=white) | [zurl](https://github.com/dbrrt/zurl) | https://dbrrt.github.io/zurl/ | Fastest library for transferring data with URLs. |
-| ![Zig](https://img.shields.io/badge/Zig-f7a41d?logo=zig&logoColor=white) | [zpod](https://github.com/dbrrt/zpod) | https://dbrrt.github.io/zpod/ | A RISC-V machine that runs one command from a snapshot. |
-
-Platforms I build and maintain:
-
-| Project | Site | About |
-| --- | --- | --- |
-| [Authdog](https://github.com/authdog) | https://www.authdog.com | Identity platform for Humans and Agents. |
+- [bolt](https://github.com/dbrrt/bolt) — HTTP/1.1, HTTP/2, HTTP/3, and gRPC from one handler, in Zig. [Docs](https://dbrrt.github.io/bolt/)
+- [zose](https://github.com/dbrrt/zose) — JOSE for Zig: JWT, JWS, JWE, and JWK.
+- [nosecrypto](https://github.com/dbrrt/nosecrypto) — JOSE for Node.js, Bun, browsers, and Cloudflare Workers. [Docs](https://dbrrt.github.io/nosecrypto/)
+- [zorm](https://github.com/dbrrt/zorm) — Centralized, type-safe schema. Run any DB dialect. [Docs](https://dbrrt.github.io/zorm/)
+- [graphql-zig-server](https://github.com/dbrrt/graphql-zig-server) — A GraphQL server on bolt. [Docs](https://dbrrt.github.io/graphql-zig-server/)
+- [zurl](https://github.com/dbrrt/zurl) — Fastest library for transferring data with URLs. [Docs](https://dbrrt.github.io/zurl/)
+- [zpod](https://github.com/dbrrt/zpod) — A RISC-V machine that runs one command from a snapshot. [Docs](https://dbrrt.github.io/zpod/)
