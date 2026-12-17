@@ -74,13 +74,13 @@ The hosted sign-in page, with the logo, copy, and colors.
 </tr>
 </table>
 
-</details>
-
 <p align="center">
   <a href="https://www.authdog.com">Website</a> ·
   <a href="https://console.authdog.com">Console</a> ·
   <a href="https://www.authdog.com/docs">Docs</a>
 </p>
+
+</details>
 
 Open source I write, often shadowed by AI. The pages are at [dbrrt.github.io](https://dbrrt.github.io/).
 
