@@ -7,6 +7,7 @@ I work on IAM for agents and humans, distributed systems, data automation and ML
 |---------|-------|
 | [authdog](https://github.com/authdog) | Open source identity and security for humans and agents |
 | [agent-tui](https://github.com/dbrrt/agent-tui) | Low-memory terminal UI for local and remote agentic workflows |
+| [zig-multiplatform](https://github.com/dbrrt/zig-multiplatform) | Write once in Zig, ship to multiple platforms |
 | [zstreamkit](https://github.com/dbrrt/zstreamkit) | Lightweight Media-over-QUIC in Zig |
 | [coface-ui](https://github.com/dbrrt/coface-ui) | Component toolkit for agents |
 | [zlama](https://github.com/dbrrt/zlama) | LLM inference engine in Zig |
