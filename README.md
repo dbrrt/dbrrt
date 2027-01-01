@@ -7,7 +7,6 @@ Recent projects contributed to over the last 30 days:
 
 | Project | Focus |
 |---------|-------|
-| [databricks/cli](https://github.com/databricks/cli) | Databricks CLI |
 | [dbrrt/glimmercn](https://github.com/dbrrt/glimmercn) | Zero-bloat typed charting library for humans and AI agents |
 | [authdog/web-sdk](https://github.com/authdog/web-sdk) | Web resources and SDK for integrating Authdog |
 | [scalake/platform](https://github.com/scalake/platform) | Open source alternative to Databricks |
