@@ -2,7 +2,7 @@
 
 I'm a Platform & SRE engineer with 10+ years of commercial experience across Pharma, Banking, and Digital. I work on IAM for agents and humans, distributed systems, data automation, and ML/DevOps.
 
-## Cool software I maintain
+## Software I maintain
 
 ### Identity & Security
 
@@ -64,7 +64,6 @@ I'm a Platform & SRE engineer with 10+ years of commercial experience across Pha
 
 - I build [Authdog](https://github.com/authdog), an authentication and identity platform for humans, AI agents, and MCP servers.
 - I work on [Scalake](https://github.com/scalake/platform), an open-source data platform alternative to Databricks.
-- I contribute to [Loculus](https://github.com/loculus-project/loculus), open-source software for microbial genomic databases.
 
 ## Social Media
 
