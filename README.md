@@ -68,4 +68,4 @@ I'm a Platform & SRE engineer with 10+ years of commercial experience across Pha
 
 ## Social Media
 
-- https://x.com/dbrrt_
+- [X](https://x.com/dbrrt_)
