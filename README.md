@@ -60,10 +60,6 @@ I'm a Platform & SRE engineer with 10+ years of commercial experience across Pha
 - [SNES-Blood](https://github.com/dbrrt/snes-blood) Super Nintendo emulator in Blood.
 - [ZigB](https://github.com/dbrrt/zigb) Game Boy emulator in Zig.
 
-## Writing
-
-- https://dbrrt.github.io (personal website & blog)
-
 ## Initiatives
 
 - I build [Authdog](https://github.com/authdog), an authentication and identity platform for humans, AI agents, and MCP servers.
